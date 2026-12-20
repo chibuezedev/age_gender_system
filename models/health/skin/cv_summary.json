@@ -1,0 +1,66 @@
+{
+ "per_fold": {
+  "fold1": {
+   "frame_level_accuracy": 0.726027397260274,
+   "frame_level_macro_f1": 0.7319252301223909
+  },
+  "fold2": {
+   "frame_level_accuracy": 0.7157534246575342,
+   "frame_level_macro_f1": 0.7079113594738594
+  },
+  "fold3": {
+   "frame_level_accuracy": 0.7147766323024055,
+   "frame_level_macro_f1": 0.6991513236785007
+  },
+  "fold4": {
+   "frame_level_accuracy": 0.7216494845360825,
+   "frame_level_macro_f1": 0.7022979017490326
+  },
+  "fold5": {
+   "frame_level_accuracy": 0.7319587628865979,
+   "frame_level_macro_f1": 0.7156282023937357
+  }
+ },
+ "summary": {
+  "frame_level_accuracy": {
+   "mean": 0.7220331403285789,
+   "std": 0.007188723826432072
+  },
+  "frame_level_macro_f1": {
+   "mean": 0.7113828034835039,
+   "std": 0.013078705644848287
+  }
+ },
+ "pooled_confusion_matrix": [
+  [
+   365,
+   127,
+   3,
+   2
+  ],
+  [
+   97,
+   462,
+   73,
+   5
+  ],
+  [
+   1,
+   44,
+   118,
+   23
+  ],
+  [
+   1,
+   4,
+   25,
+   107
+  ]
+ ],
+ "classes": [
+  "mild",
+  "moderate",
+  "severe",
+  "very_severe"
+ ]
+}

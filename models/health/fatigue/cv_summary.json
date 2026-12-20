@@ -1,0 +1,66 @@
+{
+ "per_fold": {
+  "fold1": {
+   "frame_level_accuracy": 0.5915416098226467,
+   "frame_level_macro_f1": 0.5857143469612356,
+   "video_level_accuracy": 0.5833333333333334,
+   "video_level_macro_f1": 0.5804195804195804
+  },
+  "fold2": {
+   "frame_level_accuracy": 0.6061162882268014,
+   "frame_level_macro_f1": 0.5716917610647967,
+   "video_level_accuracy": 0.5454545454545454,
+   "video_level_macro_f1": 0.47619047619047616
+  },
+  "fold3": {
+   "frame_level_accuracy": 0.785347271438696,
+   "frame_level_macro_f1": 0.7837735517167843,
+   "video_level_accuracy": 0.75,
+   "video_level_macro_f1": 0.7482517482517483
+  },
+  "fold4": {
+   "frame_level_accuracy": 0.5315754114880752,
+   "frame_level_macro_f1": 0.5310194497636147,
+   "video_level_accuracy": 0.3,
+   "video_level_macro_f1": 0.29292929292929293
+  },
+  "fold5": {
+   "frame_level_accuracy": 0.35809331312110493,
+   "frame_level_macro_f1": 0.3126855124136475,
+   "video_level_accuracy": 0.4444444444444444,
+   "video_level_macro_f1": 0.41558441558441556
+  }
+ },
+ "summary": {
+  "frame_level_accuracy": {
+   "mean": 0.5745347788194648,
+   "std": 0.15363995769063254
+  },
+  "frame_level_macro_f1": {
+   "mean": 0.5569769243840158,
+   "std": 0.16795174939218957
+  },
+  "video_level_accuracy": {
+   "mean": 0.5246464646464647,
+   "std": 0.16700279848116548
+  },
+  "video_level_macro_f1": {
+   "mean": 0.5026751026751027,
+   "std": 0.17221470654122617
+  }
+ },
+ "pooled_confusion_matrix": [
+  [
+   10728,
+   8717
+  ],
+  [
+   7798,
+   14550
+  ]
+ ],
+ "classes": [
+  "non_drowsy",
+  "drowsy"
+ ]
+}
